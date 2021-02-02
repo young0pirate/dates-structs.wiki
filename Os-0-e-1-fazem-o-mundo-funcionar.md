@@ -1,0 +1,1 @@
+****Ser profissional antes de exigir alguma remuneração
